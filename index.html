@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // Задача 1
+
+        alert("перевести рубли, доллары, или евро")
+        let rub = prompt("введите количестко рублей")
+        let ue = prompt("Введите вид валюты, Евро, или доллар")
+        let dollar = 80
+        let euro = 100
+
+        if (ue == "dollar" || ue == "Доллар" || ue == "доллар") {
+            alert(rub / dollar)
+        }
+        else if (ue == "евро" || ue == "Евро" || ue == "Euro" || ue == "euro") {
+            alert(rub / euro)
+        }
+        else { alert("Такой валюты нет в перечне предложенных") }
+
+        // Задача 2
+
+        alert("Вычислитель площади фигуры")
+        let figure = prompt("Введите название фигуры")
+
+        if (figure == "треугольник" || figure == "Треугольник") {
+            let sideA = prompt("Введите длинну основания")
+            let height = prompt("Введите высоту")
+            alert(0.5 * sideA * height)
+        }
+        else if (figure == "прямоугольник" || figure == "Прямоугольник") {
+            let sideA = prompt("Введите длину стороны А")
+            let sideB = prompt("Введите длину стороны Б")
+            alert(sideA * sideB)
+        }
+        else if (figure == "круг" || figure == "Круг") {
+            let radius = prompt("Введите радиус")
+            alert(3.14 * radius ** 2)
+        }
+        else { alert("немогу посчитать, выбери другую фигуру") }
+
+        // Задача 3
+        alert("Квартирный поисковик")
+        let apartment = prompt("Введите номер квартиры")
+        
+        // в каждом подъезде по 20 квартир, определяем подъезд
+        let porch = apartment / 20
+         if (porch <=1) { alert("подъезд №1") }
+         if (porch <=2 && porch >=1) { alert("подъезд №2") }
+         if (porch <=3 && porch >=2) { alert("подъезд №2") }
+
+        //  определим номер квартиры в нутри подъезда
+        let apartmentInPorch = Math.ceil(apartment - 1) % 20 +1
+        // определяем этаж
+        let floor = Math.ceil(apartmentInPorch / 4) 
+        {alert (`Этаж: ${floor}`)}
+       
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
